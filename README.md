@@ -24,7 +24,7 @@ The primary purpose of SAVER is to create a convenient marketplace that:
 - Promotes sustainable construction practices.
 - Creates a reliable community for exchanging surplus construction materials.
 
-## 💡 Problem Statement
+## 💡 Problem
 
 Construction and renovation projects often result in surplus building materials such as cement, bricks, tiles, pipes, electrical components, paint, wood, and other supplies.
 
@@ -40,7 +40,7 @@ As a result:
 
 SAVER aims to bridge this gap through a location-based construction surplus marketplace.
 
-## 🚀 Proposed Solution
+## 🚀 Our Solution
 
 SAVER will provide an online platform where users can register as buyers or sellers and interact through a common marketplace.
 
