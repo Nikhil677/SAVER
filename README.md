@@ -107,12 +107,11 @@ Users can filter materials according to the distance between buyers and sellers.
 
 Available distance options may include:
 
-- Within 1 KM.
-- Within 3 KM.
-- Within 5 KM.
-- Within 10 KM.
-- Within 20 KM.
-
+- Within 1-5 KM.
+- Within 6-10 KM.
+- Within 10-15 KM.
+- Within 16-20 KM.
+  
 This feature will make it easier to find nearby materials and reduce transportation difficulties.
 
 ### 6. Material Category Filtering
