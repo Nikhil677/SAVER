@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F4F5F6"/>
+  <rect x="0" y="440" width="800" height="160" fill="#E5E7EB"/>
+  <!-- Cardboard supply box -->
+  <rect x="130" y="235" width="330" height="230" rx="12" fill="#D4A574" stroke="#8B5E34" stroke-width="3.5"/>
+  <polygon points="130,235 200,175 510,175 460,235" fill="#E0B688" stroke="#8B5E34" stroke-width="3"/>
+  <!-- Modular Switch Plates -->
+  <rect x="175" y="270" width="110" height="150" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <rect x="197" y="295" width="28" height="44" rx="4" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="235" y="295" width="28" height="44" rx="4" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="197" y="355" width="66" height="42" rx="6" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <circle cx="215" cy="376" r="4" fill="#334155"/>
+  <circle cx="245" cy="376" r="4" fill="#334155"/>
+  <circle cx="230" cy="364" r="3.5" fill="#334155"/>
+
+  <!-- Second Modular Switch Plate -->
+  <rect x="315" y="290" width="110" height="130" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <rect x="335" y="315" width="30" height="80" rx="4" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+  <rect x="375" y="315" width="30" height="80" rx="4" fill="#F8FAFC" stroke="#94A3B8" stroke-width="2"/>
+
+  <!-- Copper Wire Coil -->
+  <circle cx="585" cy="380" r="105" fill="#FFFFFF" stroke="#15803D" stroke-width="18"/>
+  <circle cx="585" cy="380" r="85" fill="none" stroke="#16A34A" stroke-width="12"/>
+  <circle cx="585" cy="380" r="66" fill="none" stroke="#15803D" stroke-width="10"/>
+  <circle cx="585" cy="380" r="46" fill="#F4F5F6" stroke="#B45309" stroke-width="6"/>
+  <path d="M678 420 C710 445, 730 470, 745 495" stroke="#15803D" stroke-width="8" stroke-linecap="round"/>
+  <path d="M745 495 L756 508" stroke="#D97706" stroke-width="5" stroke-linecap="round"/>
+</svg>

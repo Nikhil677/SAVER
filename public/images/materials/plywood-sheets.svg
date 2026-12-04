@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F4F6F5"/>
+  <rect x="0" y="450" width="800" height="150" fill="#E3E7E4"/>
+  <!-- Shadow -->
+  <ellipse cx="400" cy="485" rx="250" ry="26" fill="#CBD3CE"/>
+  <!-- Back plywood sheets stacked -->
+  <polygon points="180,150 560,115 620,455 240,485" fill="#C99A6B" stroke="#8C5E35" stroke-width="3"/>
+  <polygon points="195,160 575,125 635,465 255,495" fill="#D5A87A" stroke="#8C5E35" stroke-width="3"/>
+  <polygon points="210,170 590,135 650,475 270,505" fill="#E1B88C" stroke="#8C5E35" stroke-width="3"/>
+  <!-- Front plywood sheet with wood grain -->
+  <polygon points="225,180 605,145 665,485 285,515" fill="#EAC59B" stroke="#7A4F2B" stroke-width="3.5"/>
+  <!-- Layered edge thickness -->
+  <polygon points="225,180 285,515 268,512 208,177" fill="#B58252"/>
+  <line x1="214" y1="178" x2="274" y2="513" stroke="#7A4F2B" stroke-width="1.5"/>
+  <line x1="220" y1="179" x2="280" y2="514" stroke="#9B6B40" stroke-width="1.5"/>
+  <!-- Subtle wood grain lines -->
+  <path d="M270 215 C360 205, 470 198, 575 182" stroke="#D3A272" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M282 265 C375 258, 485 245, 588 232" stroke="#D3A272" stroke-width="2" stroke-linecap="round"/>
+  <path d="M294 318 C390 305, 490 298, 600 284" stroke="#D3A272" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M306 372 C410 362, 505 352, 615 338" stroke="#D3A272" stroke-width="2" stroke-linecap="round"/>
+  <path d="M318 430 C425 415, 520 408, 630 392" stroke="#D3A272" stroke-width="2.5" stroke-linecap="round"/>
+  <!-- Dimension corner tag -->
+  <rect x="470" y="405" width="120" height="44" rx="8" fill="#15803D" opacity="0.92"/>
+  <text x="530" y="432" text-anchor="middle" fill="#FFFFFF" font-family="system-ui, sans-serif" font-size="16" font-weight="700">18mm BWP</text>
+</svg>
